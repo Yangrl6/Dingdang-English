@@ -1,0 +1,6 @@
+{
+  "name": "图词记 - 趣味图解英语单词学习",
+  "description": "类似百词斩的趣味图解英语单词学习网站，支持艾宾浩斯遗忘曲线自动提醒复习、每日打卡目标、生词本、易混词助记、离线背诵、英美音朗读与 AI 例句生成。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
